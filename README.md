@@ -1,6 +1,5 @@
 # Air Quality in Schools 🌬️
 
-<img width="200" height="150" alt="WindMightBooshGIF" src="https://github.com/user-attachments/assets/da4925ac-0dd8-4158-9362-3a63bdd785b6" />
 
  
 ## A sample lesson to help students with their Coursework Project.
