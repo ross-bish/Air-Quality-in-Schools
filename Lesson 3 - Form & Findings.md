@@ -154,13 +154,39 @@ With **All** chosen, you should get **r = 0.70**. Copy this table and fill in th
 | Closed | |
  
 What does the difference tell you? 🤔
+
+---
+### How to Describe a Correlation 🤓
+
+Use these five steps:
+
+1. **Direction**: Is it positive or negative?
+2. **Strength**: Is it weak, moderate or strong? Always give the value of `r`.
+3. **Meaning**: What happens, in plain English?
+4. **Reason**: What could explain it?
+5. **Caution**: What can't we be sure of?
+
+**Example:** A school canteen compares the outdoor temperature with the number of hot meals sold each day, and gets `r = -0.72`. _(These numbers are made up.)_
+
+| Step | Example |
+|---|---|
+| Direction and strength | There is a strong negative correlation between outdoor temperature and hot meals sold (r = -0.72). |
+| Meaning | On warmer days, the canteen tends to sell fewer hot meals. |
+| Reason | Students may prefer cold food when the weather is warm. |
+| Caution | This doesn't prove that temperature is the cause. Other things, such as the menu, could also affect sales. |
+
+**Your turn:** ✍🏽 Use the five steps to describe the correlation between minutes into class and CO₂. Then compare windows open with windows closed.
+
+💡**Note:** `r` tells you how closely the points follow a straight line. It **doesn't** tell you how quickly CO₂ rises. To show that, compare the average CO₂ early and late in a class.
  
 ---
  
 ## Step 5: Write the Findings ✍🏽
  
-Add **three** findings to the end of `2_Findings.py`. Complete the sentences in your own words:
- 
+Add **three** findings to the end of `2_Findings.py`. 
+At least **one** finding should describe a correlation, using the five steps above.
+Complete the sentences in your own words:
+
 ```python
 st.header("Finding 1")
 st.write("**Claim:** In this simulated dataset, ...")
