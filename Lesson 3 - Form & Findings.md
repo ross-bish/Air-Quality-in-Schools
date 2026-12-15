@@ -217,7 +217,9 @@ Try to answer one of these in each finding:
 - `header=False` stops the column names from being written again.
  
 ### 3. **What is `r`?** 📐
-- `r` is always between -1 and 1.
+- `r` is the correlation coefficient:
+  - a number from −1 to 1 that tells you how closely two sets of values follow a straight line.
+-  `r` is always between -1 and 1.
 - Close to **1**: both values go up together.
 - Close to **-1**: one goes up as the other goes down.
 - Close to **0**: there's no clear straight-line pattern.
