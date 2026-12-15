@@ -64,6 +64,7 @@ df = pd.read_csv("classroom_air_quality_raw_v2.csv")
  
 print(len(df))                                   # How many rows?
 print(df.dtypes)                                 # What type is each column?
+print(df["date"].unique())                       # Any odd date formats?
 print(df["room"].unique())                       # Any odd room names?
 print(df["windows_open"].unique())               # Any odd yes/no values?
 print(df["co2_ppm"].min(), df["co2_ppm"].max())  # Any impossible values?
@@ -78,7 +79,7 @@ print(df.isna().sum())                           # Any blanks?
  
 There are **six** types of error to find:
 1. Room names written in different ways
-2. Dates in two different formats _(open the CSV and scroll down the date column)_
+2. Dates in two different formats _(look at the output of `df["date"].unique()`)_
 3. Yes/no values with different capitals
 4. Repeated rows
 5. CO₂ values that can't be real
