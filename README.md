@@ -7,9 +7,8 @@
 - Pandas
 - Streamlit
 
-
 | Lesson | What you'll build | Coursework link |
 |---|---|---|
-| [1. Clean the Data](1.%20Lesson%201%20Clean%20the%20data%20.md) | `clean.py` | BR1 |
-| [2. Charts and Filters](2.%20Charts%20and%20Filters.md) | `Home.py`, with two charts and a combined filter | BR2, BR3, AR1, AR3 |
-| [3. Form and Findings](3.%20Form%20and%20Findings.md) | A validated form and a findings page with correlation | AR2, AR3 |
+| [Lesson 1 - Clean the data](Lesson%201%20-%20Clean%20the%20data.md) | `clean.py` | BR1 |
+| [Lesson 2 - Charts and Filters](Lesson%202%20-%20Charts%20and%20Filters.md) | `Home.py`, with two charts and a combined filter | BR2, BR3, AR1, AR3 |
+| [Lesson 3 - Form & Findings](Lesson%203%20-%20Form%20%26%20Findings.md) | A validated form and a findings page with correlation | AR2, AR3 |
