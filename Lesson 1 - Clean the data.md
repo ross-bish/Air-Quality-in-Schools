@@ -104,7 +104,7 @@ df["room"] = df["room"].str.title()              # "m11" becomes "M11"
 df["room"] = df["room"].replace("Lab3", "Lab 3")
 print("Rooms:", df["room"].nunique())            # Count the different rooms
  
-# 3. Change dates like 02/11/2026 into 2026-11-02
+# 3. Function to change dates like 02/11/2026 into 2026-11-02
 def fix_date(text):
     if "/" in text:
         day, month, year = text.split("/")
