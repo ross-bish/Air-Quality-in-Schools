@@ -72,7 +72,7 @@ print(df.duplicated().sum())                     # How many repeated rows?
 print(df.isna().sum())                           # Any blanks?
 ```
  
-**Error hunt:** With a partner, find as many types of error as you can. Don't fix anything yet!
+**🔎Error hunt:** With a partner, find as many types of error as you can. Don't fix anything yet!
  
 <details>
     <summary>👀 Help Here </summary>
